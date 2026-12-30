@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="196" viewBox="0 0 440 196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect x="1" y="1" width="438" height="194" rx="22" fill="#f6f8fb" stroke="#cfd8e3" stroke-width="1"/>
+  <rect x="9" y="9" width="422" height="178" rx="16" fill="none" stroke="#b8c6d6" stroke-width="1.2" stroke-dasharray="4 5" stroke-linecap="round"/>
+  <g opacity="0.8">
+    <circle cx="384" cy="36" r="4" fill="#c78377"/>
+    <circle cx="398" cy="36" r="4" fill="#c99b4f"/>
+    <circle cx="412" cy="36" r="4" fill="#599688"/>
+  </g>
+  <text x="30" y="42" font-size="19" font-weight="700" fill="#42688a">Languages</text>
+  <text x="364" y="40" font-size="11" font-weight="600" text-anchor="end" letter-spacing="0.6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#5d6d82">BY SIZE</text>
+  <line x1="30" y1="54" x2="410" y2="54" stroke="#b8c6d6" stroke-width="1" opacity="0.65"/>
+
+  <defs>
+    <clipPath id="langBar-light">
+      <rect x="30" y="70" width="380" height="16" rx="8"/>
+    </clipPath>
+  </defs>
+  <rect x="30" y="70" width="380" height="16" rx="8" fill="#e3eaf2"/>
+  <g clip-path="url(#langBar-light)">
+    <rect x="30.00" y="70" width="149.36" height="16" fill="#4f7da6"/>
+    <rect x="179.36" y="70" width="71.36" height="16" fill="#c49547"/>
+    <rect x="250.72" y="70" width="59.55" height="16" fill="#4a8f82"/>
+    <rect x="310.27" y="70" width="58.24" height="16" fill="#7476a8"/>
+    <rect x="368.51" y="70" width="26.08" height="16" fill="#b87366"/>
+    <rect x="394.59" y="70" width="15.41" height="16" fill="#8393a8"/>
+  </g>
+
+  <circle cx="35" cy="111.5" r="4.8" fill="#4f7da6"/>
+  <text x="47" y="116" font-size="13.5" font-weight="500" fill="#5d6d82">Python</text>
+  <text x="202" y="116" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">39.3%</text>
+  <circle cx="233" cy="111.5" r="4.8" fill="#c49547"/>
+  <text x="245" y="116" font-size="13.5" font-weight="500" fill="#5d6d82">HTML</text>
+  <text x="410" y="116" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">18.8%</text>
+  <circle cx="35" cy="136.5" r="4.8" fill="#4a8f82"/>
+  <text x="47" y="141" font-size="13.5" font-weight="500" fill="#5d6d82">TypeScript</text>
+  <text x="202" y="141" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">15.7%</text>
+  <circle cx="233" cy="136.5" r="4.8" fill="#7476a8"/>
+  <text x="245" y="141" font-size="13.5" font-weight="500" fill="#5d6d82">JavaScript</text>
+  <text x="410" y="141" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">15.3%</text>
+  <circle cx="35" cy="161.5" r="4.8" fill="#b87366"/>
+  <text x="47" y="166" font-size="13.5" font-weight="500" fill="#5d6d82">CSS</text>
+  <text x="202" y="166" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">6.9%</text>
+  <circle cx="233" cy="161.5" r="4.8" fill="#8393a8"/>
+  <text x="245" y="166" font-size="13.5" font-weight="500" fill="#5d6d82">Other</text>
+  <text x="410" y="166" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">4.1%</text>
+</svg>

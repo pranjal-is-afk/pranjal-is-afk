@@ -1,0 +1,53 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'pranjal-is-afk/pranjal-is-afk' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate light and dark SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/generate-stats.mjs
+
+      - name: Validate and commit updated cards
+        run: |
+          set -euo pipefail
+          cards=(assets/{summary,languages}-{light,dark}.svg)
+          python3 - "${cards[@]}" <<'PY'
+          import sys
+          from xml.etree import ElementTree as ET
+          for file in sys.argv[1:]:
+              root = ET.parse(file).getroot()
+              assert root.tag == '{http://www.w3.org/2000/svg}svg'
+              assert root.get('viewBox') == '0 0 440 196'
+              assert len(root.findall('.//{*}text')) >= 6
+          PY
+          git add -- "${cards[@]}"
+          if git diff --cached --quiet; then
+            echo "Cards are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public GitHub profile cards"
+          git push origin HEAD:main
