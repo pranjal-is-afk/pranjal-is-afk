@@ -21,20 +21,35 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate light and dark snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?color_snake=#c49547&color_dots=#e6ecf3,#c8d9ea,#9ab9d6,#6e97bd,#42688a
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e6c37d&color_dots=#252d3a,#2f455c,#426282,#5e86ad,#8db4d8
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
 
-      - name: Push SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - uses: actions/setup-node@v4
         with:
-          target_branch: output
-          build_dir: dist
+          node-version: '22'
+
+      - name: Generate light and dark snake SVGs
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          SNAKE_OUT_DIR: dist
+        run: node scripts/generate-snake.mjs
+
+      - name: Validate and push SVGs to output branch
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from xml.etree import ElementTree as ET
+          for f in ("dist/github-snake.svg", "dist/github-snake-dark.svg"):
+              root = ET.parse(f).getroot()
+              assert root.tag == "{http://www.w3.org/2000/svg}svg"
+          PY
+          git fetch origin output || true
+          mkdir -p /tmp/snake-branch
+          cp dist/github-snake.svg dist/github-snake-dark.svg /tmp/snake-branch/
+          cd /tmp/snake-branch
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-snake.svg github-snake-dark.svg
+          git commit -m "Refresh calm-blue contribution snake SVGs"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin output
