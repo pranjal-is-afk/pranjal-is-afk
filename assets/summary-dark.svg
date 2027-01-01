@@ -18,14 +18,14 @@
   <g transform="translate(30, 118)">
     <path transform="translate(9, -5)" d="M-6.5 6V-6Q-6.5 -8.5 -4 -8.5H6V4.5H-4Q-7.5 4.5 -6 7.5H6M-2.5 -4.5V0.5" fill="none" stroke="#9fc0de" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="28" y="0" font-size="15" font-weight="500" fill="#a4b2c4">Public repos</text>
-    <text x="244" y="0" font-size="17" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">6</text>
+    <text x="244" y="0" font-size="17" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">8</text>
   </g>
 
   <g transform="translate(30, 154)">
     <circle cx="9" cy="-5" r="5" fill="#86bfb2" opacity="0.22"/>
     <circle cx="9" cy="-5" r="3" fill="#86bfb2"/>
     <text x="28" y="0" font-size="15" font-weight="500" fill="#a4b2c4">Commits (yr)</text>
-    <text x="244" y="0" font-size="17" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">21</text>
+    <text x="244" y="0" font-size="17" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">32</text>
   </g>
 
   <!-- Minimal cozy desk-robot companion matching the 3D banner -->

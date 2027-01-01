@@ -17,30 +17,30 @@
   </defs>
   <rect x="30" y="70" width="380" height="16" rx="8" fill="#293342"/>
   <g clip-path="url(#langBar-dark)">
-    <rect x="30.00" y="70" width="149.36" height="16" fill="#7ea6cc"/>
-    <rect x="179.36" y="70" width="71.36" height="16" fill="#e6c37d"/>
-    <rect x="250.72" y="70" width="59.55" height="16" fill="#86bfb2"/>
-    <rect x="310.27" y="70" width="58.24" height="16" fill="#a9a7d4"/>
-    <rect x="368.51" y="70" width="26.08" height="16" fill="#d79687"/>
-    <rect x="394.59" y="70" width="15.41" height="16" fill="#7f8ea3"/>
+    <rect x="30.00" y="70" width="120.89" height="16" fill="#7ea6cc"/>
+    <rect x="150.89" y="70" width="116.53" height="16" fill="#e6c37d"/>
+    <rect x="267.42" y="70" width="62.89" height="16" fill="#86bfb2"/>
+    <rect x="330.31" y="70" width="45.70" height="16" fill="#a9a7d4"/>
+    <rect x="376.01" y="70" width="21.96" height="16" fill="#d79687"/>
+    <rect x="397.97" y="70" width="12.03" height="16" fill="#7f8ea3"/>
   </g>
 
   <circle cx="35" cy="111.5" r="4.8" fill="#7ea6cc"/>
-  <text x="47" y="116" font-size="13.5" font-weight="500" fill="#a4b2c4">Python</text>
-  <text x="202" y="116" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">39.3%</text>
+  <text x="47" y="116" font-size="13.5" font-weight="500" fill="#a4b2c4">TypeScript</text>
+  <text x="202" y="116" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">31.8%</text>
   <circle cx="233" cy="111.5" r="4.8" fill="#e6c37d"/>
-  <text x="245" y="116" font-size="13.5" font-weight="500" fill="#a4b2c4">HTML</text>
-  <text x="410" y="116" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">18.8%</text>
+  <text x="245" y="116" font-size="13.5" font-weight="500" fill="#a4b2c4">Python</text>
+  <text x="410" y="116" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">30.7%</text>
   <circle cx="35" cy="136.5" r="4.8" fill="#86bfb2"/>
-  <text x="47" y="141" font-size="13.5" font-weight="500" fill="#a4b2c4">TypeScript</text>
-  <text x="202" y="141" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">15.7%</text>
+  <text x="47" y="141" font-size="13.5" font-weight="500" fill="#a4b2c4">HTML</text>
+  <text x="202" y="141" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">16.5%</text>
   <circle cx="233" cy="136.5" r="4.8" fill="#a9a7d4"/>
   <text x="245" y="141" font-size="13.5" font-weight="500" fill="#a4b2c4">JavaScript</text>
-  <text x="410" y="141" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">15.3%</text>
+  <text x="410" y="141" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">12.0%</text>
   <circle cx="35" cy="161.5" r="4.8" fill="#d79687"/>
   <text x="47" y="166" font-size="13.5" font-weight="500" fill="#a4b2c4">CSS</text>
-  <text x="202" y="166" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">6.9%</text>
+  <text x="202" y="166" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">5.8%</text>
   <circle cx="233" cy="161.5" r="4.8" fill="#7f8ea3"/>
   <text x="245" y="166" font-size="13.5" font-weight="500" fill="#a4b2c4">Other</text>
-  <text x="410" y="166" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">4.1%</text>
+  <text x="410" y="166" font-size="13.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#efe9dc">3.2%</text>
 </svg>
