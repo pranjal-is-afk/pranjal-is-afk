@@ -25,7 +25,7 @@
     <circle cx="9" cy="-5" r="5" fill="#599688" opacity="0.22"/>
     <circle cx="9" cy="-5" r="3" fill="#599688"/>
     <text x="28" y="0" font-size="15" font-weight="500" fill="#5d6d82">Commits (yr)</text>
-    <text x="244" y="0" font-size="17" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">32</text>
+    <text x="244" y="0" font-size="17" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#2c394b">64</text>
   </g>
 
   <!-- Minimal cozy desk-robot companion matching the 3D banner -->
